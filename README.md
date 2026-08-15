@@ -35,9 +35,3 @@ I'm Kauan, a developer in progress from Brazil.
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
 </div>
-
-## 🔥   My Stats :</h3>
-
-<div data-importer="stats" align="center">
-  <img src="https://streak-stats.demolab.com?user=Kauan-Santanna&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-</div>
